@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.3.3] - 2026-12-16
+
+### Changed
+- Picks up game-common 1.27.0: the game opens from SimpleUI's custom Quick
+  Actions (PluginBase:launch).
+
 ## [1.3.2] - 2026-12-15
 
 ### Changed
